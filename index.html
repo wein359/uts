@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata & Jadwal Kuliah</title>
+  <link rel="stylesheet" href="uts.css">
+</head>
+<body class="light">
+  <div class="theme-toggle">
+    <button onclick="toggleTheme()">🌙/☀️ Ganti Tema</button>
+  </div>
+
+  <h1>Biodata Diri</h1>
+  <hr width="600px">
+  <table cellpadding="10px">
+    <tr>
+      <td>Nama</td>
+      <td>: Wein Ilham Lutfi</td>
+      <td rowspan="6"><img src="poto1.jpg" height="200px" width="170px"></td>
+    </tr>
+    <tr>
+      <td>Nim</td>
+      <td>: 241401101</td>
+    </tr>
+    <tr>
+      <td>Kom</td>
+      <td>: B</td>
+    </tr>
+    <tr>
+      <td>Hobi</td>
+      <td>: Membaca</td>
+    </tr>
+    <tr>
+      <td>Motto Hidup</td>
+      <td>: Berani Hidup Tak Takut Mati</td>
+    </tr>
+    <tr>
+      <td>Perkenalan Singkat</td>
+      <td>: Saya Lahir Di Palembang Pada Tanggal 20 Januari 2007, Anak Kedua dari dua bersaudara, Asal sekolah saya dari MAS Darul Arafah Raya.</td>
+    </tr>
+  </table>
+
+  <br><h2>Jadwal Kuliah</h2>
+  <hr width="600px">
+  <table cellpadding="10px" border="1" id="jadwalTable">
+    <tr>
+      <th>Hari</th>
+      <th>Mata Kuliah</th>
+      <th>Jam Masuk</th>
+      <th>Ruang Kelas</th>
+    </tr>
+    <tr>
+      <td>Senin</td>
+      <td>Manajemen Investasi</td>
+      <td>13.00 - 15.30</td>
+      <td>MNJ3103</td>
+    </tr>
+    <tr>
+      <td>Selasa</td>
+      <td>IELTS Preparation</td>
+      <td>10:30 - 12:10</td>
+      <td>SAE3108</td>
+    </tr>
+    <tr>
+      <td rowspan="2">Rabu</td>
+      <td>Basis Data</td>
+      <td>10:30 - 13:00</td>
+      <td>ILK2104</td>
+    </tr>
+    <tr>
+      <td>Wirausaha Digital</td>
+      <td>13:50 - 15:30</td>
+      <td>ILK2108</td>
+    </tr>
+    <tr>
+      <td rowspan="2">Kamis</td>
+      <td>Struktur Data</td>
+      <td>08.00 - 10:30</td>
+      <td>ILK2109</td>
+    </tr>
+    <tr>
+      <td>Pemrograman Web</td>
+      <td>12.10 - 14.40</td>
+      <td>ILK2106</td>
+    </tr>
+     <tr>
+      <td rowspan="2">Jum'at</td>
+      <td>Lab pemrograman web</td>
+      <td>08:00 - 09.40</td>
+      <td>Lab 3</td>
+        </tr>
+    <tr>
+      <td>Lab Struktur Data</td>
+      <td>10:30 - 12:10</td>
+      <td>Lab 1</td>
+   </tr>
+    <tr>
+      <td>Sabtu</td>
+      <td>Tidak Ada Jadwal Kuliah Hari Ini</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Minggu</td>
+      <td>Tidak Ada Jadwal Kuliah Hari Ini</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  </table>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+      document.body.classList.toggle("light");
+    }
+ </script>
+<div class="nav-section">
+  <h2>Bagian Tambahan</h2>
+  <button onclick="showContent('Mengenal HTML,CSS,Javascript dan Tailwind')">Pengenalan Mengenai Website</button>
+  <button onclick="showContent('Membuat Website')">Cara Membuat Website Sederhana</button>
+  <button onclick="showContent('Kesan dan Pesan')">Kesan dan Pesan Belajar Pemrograman Web</button>
+</div>
+
+
+<div id="contentArea">
+  <p>Klik salah satu tombol di atas untuk menampilkan isi bagian tersebut.</p>
+</div>
+
+
+<script>
+  function toggleTheme() {
+    document.body.classList.toggle("dark");
+    document.body.classList.toggle("light");
+  }
+
+  function showContent(section) {
+    const contentArea = document.getElementById("contentArea");
+    let content = "";
+
+    if (section === "Mengenal HTML,CSS,Javascript dan Tailwind") {
+      content = `
+        <h3>Mengenal HTML, CSS, JavaScript, dan Tailwind</h3>
+        <p>
+          <strong>HTML (HyperText Markup Language)</strong> adalah bahasa standar yang digunakan untuk membuat dan menyusun halaman web.
+          Dengan HTML, kita dapat menentukan struktur dan isi dari sebuah halaman, seperti teks, gambar, tautan, tabel, dan elemen lainnya.
+        </p>
+        <p>
+          <strong>CSS (Cascading Style Sheets)</strong> adalah bahasa yang digunakan untuk mengatur tampilan atau gaya dari halaman web yang dibuat dengan HTML.
+          CSS mengatur warna, ukuran, posisi, dan jenis huruf agar tampilan web lebih menarik.
+        </p>
+        <p>
+          <strong>JavaScript</strong> adalah bahasa pemrograman yang membuat halaman web menjadi interaktif dan dinamis.
+          Kalau HTML membangun struktur dan CSS mengatur tampilannya, maka JavaScript menambahkan logika dan aksi seperti tombol yang bisa diklik, animasi, dan form yang bisa divalidasi.
+        </p>
+        <p>
+          <strong>Tailwind CSS</strong> adalah framework CSS berbasis utility-first yang memudahkan pembuatan tampilan website dengan cepat dan konsisten tanpa menulis CSS dari nol.
+          Dengan Tailwind, kamu bisa mengatur desain langsung di HTML menggunakan kelas-kelas siap pakai seperti warna, ukuran, margin, dan padding.
+        </p>
+      `;
+    } else if (section === "Membuat Website") {
+      content = `
+        <h3>Cara Membuat Website Sederhana</h3>
+        <p>
+          Untuk membuat sebuah website sederhana, langkah pertama adalah menyiapkan alat seperti text editor (Visual Studio Code atau Notepad++) dan browser (Google Chrome atau Firefox).
+          Setelah itu, buat folder proyek dengan nama misalnya “website-sederhana” yang berisi tiga file utama: HTML, CSS, dan script.js.
+          Buat struktur dasar di file HTML, lalu atur tampilannya dengan CSS dan tambahkan interaktivitas dengan JavaScript.
+          Terakhir, buka file HTML di browser untuk melihat hasilnya.
+          Kamu juga dapat menggunakan Tailwind CSS agar tampilan website lebih cepat dan modern.
+        </p>
+      `;
+    } else if (section === "Kesan dan Pesan") {
+      content = `
+        <h3>Kesan dan Pesan Belajar Pemrograman Web</h3>
+        <p>
+          Selama belajar pemrograman web, saya merasa sangat tertantang sekaligus antusias.
+          Awalnya, memahami HTML, CSS, dan JavaScript terasa membingungkan, tetapi seiring berjalannya waktu, saya mulai memahami bagaimana ketiganya saling terhubung.
+        </p>
+        <p>
+          Kesan saya adalah bahwa pemrograman web sangat menyenangkan karena hasil kerja kita bisa langsung terlihat di browser.
+          Setiap baris kode yang berhasil dijalankan memberi rasa puas tersendiri.
+        </p>
+        <p>
+          Pesan saya, jangan cepat menyerah dalam belajar web programming. 
+          Kuasai dasar-dasarnya terlebih dahulu, sering berlatih membuat proyek kecil, dan terus eksplorasi teknologi baru seperti framework CSS atau JavaScript modern.
+          Dengan ketekunan, kemampuan kita dalam membuat website akan berkembang pesat.
+        </p>
+      `;
+    }
+
+    contentArea.innerHTML = content;
+    contentArea.scrollIntoView({ behavior: "smooth" });
+  }
+</script>
